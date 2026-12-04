@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Roger Matos | QA &amp; SDET</title>
+<meta content="Portfólio de Roger Matos, Analista de Qualidade de Software (QA): testes manuais, automação web e mobile, APIs e banco de dados." name="description"/>
+<meta content="#101318" name="theme-color"/>
+<!-- Prévia ao compartilhar o link (WhatsApp, LinkedIn, X, Slack, Discord...) -->
+<meta content="website" property="og:type"/>
+<meta content="Roger Matos" property="og:site_name"/>
+<meta content="Roger Matos | Analista de QA e SDET" property="og:title"/>
+<meta content="Testes manuais e exploratórios, automação web e mobile, APIs e banco de dados. Conheça meus projetos e minha trajetória em qualidade de software." property="og:description"/>
+<meta content="pt_BR" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<!-- 1200x630: formato padrão (LinkedIn, Facebook, X, Slack, Discord) -->
+<!-- 600x600: miniatura quadrada (alguns apps, como o WhatsApp, preferem) -->
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Roger Matos | Analista de QA e SDET" name="twitter:title"/>
+<meta content="Testes manuais e exploratórios, automação web e mobile, APIs e banco de dados." name="twitter:description"/>
+<link href="assets/favicon-rm.png" rel="icon" type="image/png" sizes="256x256"/>
+<!-- Aplica tema e idioma antes de pintar a página (evita "piscar") -->
+<script>
+    (function () {
+      var root = document.documentElement;
+      try {
+        var theme = localStorage.getItem('rm-theme') ||
+          (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        var lang = localStorage.getItem('rm-lang');
+        if (!lang) {
+          var nav = (navigator.languages && navigator.languages[0]) || navigator.language || 'pt';
+          lang = /^pt/i.test(nav) ? 'pt' : 'en';
+        }
+        root.dataset.theme = theme;
+        root.dataset.lang = lang;
+        root.lang = lang === 'en' ? 'en' : 'pt-BR';
+      } catch (e) {
+        root.dataset.theme = 'dark';
+        root.dataset.lang = 'pt';
+      }
+    })();
+  </script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="css/styles.css" rel="stylesheet"/>
+<link href="css/refinements.css" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="css/identity.css" rel="stylesheet"/></head>
+<body>
+<a class="skip-link" data-i18n="skip" href="#main">Pular para o conteúdo</a>
+<!-- ============ NAV ============ -->
+<header class="topbar">
+<nav aria-label="Navegação principal" class="nav container" data-i18n-aria="nav.label">
+<a class="nav__brand" href="#home"><span aria-hidden="true" class="brand-mark">RM</span><span>Roger Matos</span></a>
+<ul class="nav__menu" id="nav-menu">
+<li><a data-i18n="nav.about" href="#sobre">Sobre</a></li>
+<li><a data-i18n="nav.skills" href="#skills">Competências</a></li>
+<li><a data-i18n="nav.stack" href="#stack">Ferramentas</a></li>
+<li><a data-i18n="nav.projects" href="#projetos">Projetos</a></li>
+<li><a data-i18n="nav.journey" href="#trajetoria">Trajetória</a></li>
+<li><a data-i18n="nav.testimonials" href="#depoimentos">Depoimentos</a></li>
+<li><a data-i18n="nav.contact" href="#contato">Contato</a></li>
+</ul>
+<div class="nav__tools">
+<div aria-label="Idioma" class="lang-switch" data-i18n-aria="lang.label" role="group">
+<button aria-label="Português" class="lang-switch__btn" data-set-lang="pt" type="button">PT</button>
+<button aria-label="English" class="lang-switch__btn" data-set-lang="en" type="button">EN</button>
+</div>
+<button aria-label="Alternar tema claro/escuro" class="icon-btn theme-toggle" data-i18n-aria="theme.toggle" type="button">
+<svg aria-hidden="true" class="icon-sun" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+<svg aria-hidden="true" class="icon-moon" viewbox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"></path></svg>
+</button>
+<button aria-controls="nav-menu" aria-expanded="false" aria-label="Abrir menu" class="nav__toggle">
+<span></span><span></span><span></span>
+</button>
+</div>
+</nav>
+<span aria-hidden="true" class="scroll-line"></span>
+</header>
+<main id="main">
+<!-- ============ HERO ============ -->
+<section class="hero container" id="home">
+<div class="hero__content">
+<p class="prompt">QUALITY ENGINEERING</p>
+<h1 class="hero__name">Roger Matos</h1>
+<p class="hero__role"><span data-i18n="hero.role">Analista de Qualidade de Software | SDET</span> </p>
+<p class="hero__tagline" data-i18n="hero.tagline">Atuo da análise de requisitos à entrega, combinando testes, automação e indicadores para evoluir a qualidade de aplicações Web e Mobile.</p>
+<pre class="boot"><code><span class="ok">[ OK ]</span> <span data-i18n="boot.1">Testes manuais e exploratórios</span>
+<span class="ok">[ OK ]</span> <span data-i18n="boot.2">Automação web e mobile</span>
+<span class="ok">[ OK ]</span> <span data-i18n="boot.3">APIs e banco de dados</span>
+<span class="ok">[ OK ]</span> <span data-i18n="boot.4">Indicadores de qualidade e CI/CD</span></code></pre>
+<div class="hero__actions">
+<a class="btn btn--primary" href="#projetos"><span data-i18n="hero.cta">Ver projetos</span> </a>
+<a class="btn" download="ROGER_MATOS_Curriculo.pdf" href="assets/ROGER_MATOS_Curriculo.pdf"><span data-i18n="hero.cv">Baixar currículo</span></a>
+</div><div class="hero__contacts"><a data-i18n="hero.contact" href="mailto:rogergabrielhid@gmail.com">Entre em contato</a><a href="https://www.linkedin.com/in/roger-matos/" rel="noopener" target="_blank">LinkedIn</a><a href="https://github.com/Roger-Matos" rel="noopener" target="_blank">GitHub</a></div>
+</div>
+<div class="window hero__avatar-window">
+<div class="window__bar">
+
+<span class="window__title">roger-matos / portrait</span>
+
+</div>
+<figure aria-label="Retrato de Roger Matos em arte ASCII" class="avatar" data-i18n-aria="avatar.alt" role="img">
+<canvas aria-hidden="true" class="avatar__canvas"></canvas>
+<noscript><img alt="" height="460" src="assets/roger.jpg" width="460"/></noscript>
+</figure>
+<p aria-hidden="true" class="avatar__hint"><span class="ok">›</span> <span data-i18n="avatar.hint">passe o mouse · clique para redesenhar</span></p>
+</div>
+</section>
+<!-- ============ SOBRE ============ -->
+<section class="section container" id="sobre">
+<p class="eyebrow" data-i18n="about.eyebrow">Sobre</p>
+<h2 class="section__title" data-i18n="about.title">Quem eu sou</h2>
+<div class="about">
+<div class="about__text reveal">
+<p class="lead" data-i18n-html="about.lead">Sou Analista de QA com mais de 3 anos de experiência em aplicações Web, Mobile e APIs.</p>
+<p data-i18n-html="about.p1">Planejo testes por risco, investigo defeitos e construo automações com Playwright, Cypress, Appium, WebdriverIO e TypeScript. Trabalho com Produto, Desenvolvimento e clientes para entender o contexto de cada entrega.</p>
+<p data-i18n="about.p2">Na Deskfy, criei e mantenho 70 cenários Web para quatro perfis de acesso. Estruturei a automação Android e iOS e otimizei a pipeline Mobile de cerca de 110 para 53–60 minutos. Também desenvolvi um dashboard de indicadores de QA do zero até o deploy na AWS.</p>
+</div>
+<!-- Certificação CTFL removida por enquanto -->
+<ul class="pillars">
+<li class="pillar reveal">
+<h3 data-i18n="pillar.1.title">Encontrar</h3>
+<p data-i18n="pillar.1.text">Bugs são encontrados antes de chegar ao usuário, quando corrigir é mais barato.</p>
+</li>
+<li class="pillar reveal">
+<h3 data-i18n="pillar.2.title">Automatizar</h3>
+<p data-i18n="pillar.2.text">Robôs de teste repetem as verificações a cada nova versão, sem cansar e sem esquecer nada.</p>
+</li>
+<li class="pillar reveal">
+<h3 data-i18n="pillar.3.title">Cuidar</h3>
+<p data-i18n="pillar.3.text">Foco na experiência: o sistema não basta funcionar, ele precisa ser bom de usar.</p>
+</li>
+</ul>
+</div>
+</section>
+<!-- ============ SKILLS ============ -->
+<section class="section container" id="skills">
+<p class="eyebrow" data-i18n="skills.eyebrow">Competências</p>
+<h2 class="section__title" data-i18n="skills.title">O que eu levo para o time</h2>
+<p class="section__intro" data-i18n="skills.intro">Na prática, é assim que eu ajudo a entregar software com qualidade.</p>
+<div class="skills">
+<!-- 1. Manual e exploratório -->
+<article class="skill reveal">
+<div class="skill__body">
+<h3 data-i18n="sk.manual.title">Testes manuais e exploratórios</h3>
+<p data-i18n="sk.manual.text">
+              Executo os cenários funcionais e vou além do roteiro: testo valores inesperados, caminhos alternativos e o que acontece quando o usuário faz algo que ninguém previu. Investigo a tela, os erros e a comunicação com o servidor para entender a causa de cada problema.
+            </p>
+</div>
+<div aria-hidden="true" class="skill__visual">
+<div class="scene scene--manual" data-loop="8000">
+<div class="mock">
+<div class="mock__bar"><i></i><i></i><i></i><span data-i18n="sc.m.url">app.banco/pix</span></div>
+<div class="mock__screen">
+<span class="sk sk--title"></span>
+<span class="sk"></span>
+<div class="mock__field" data-at="2600" data-keep="">
+<span class="mock__label" data-i18n="sc.m.label">valor</span>
+<span class="mock__input">R$ <span data-at="500" data-i18n="sc.m.value" data-type="-50,00"></span></span>
+</div>
+<span class="mock__btn" data-at="1800" data-i18n="sc.m.btn" data-keep="">Enviar Pix</span>
+<span class="mock__toast" data-at="2100" data-i18n="sc.m.toast">✓ Pix enviado</span>
+</div>
+</div>
+<div class="ticket" data-at="3300">
+<p class="ticket__head"><b>BUG-214</b><span class="sev" data-i18n="sc.m.sev">alta</span></p>
+<p class="ticket__title" data-i18n="sc.m.bug">Pix aceita valor negativo</p>
+<p class="ticket__meta" data-i18n="sc.m.meta">3 passos · print · log da API</p>
+</div>
+</div>
+</div>
+</article>
+<!-- 2. Automação web e mobile -->
+<article class="skill reveal">
+<div class="skill__body">
+<h3 data-i18n="sk.auto.title">Automação de testes web e mobile</h3>
+<p data-i18n="sk.auto.text">
+              Automatizo as jornadas mais importantes do usuário, do login ao checkout, para que sejam verificadas a cada nova versão, tanto no navegador quanto em aplicativos Android e iOS.
+            </p>
+</div>
+<div aria-hidden="true" class="skill__visual">
+<div class="scene scene--term" data-loop="7000">
+<p class="term__cmd"><span class="ok">$</span> <span data-at="200" data-type="npx playwright test checkout"></span></p>
+<ul class="run">
+<li data-at="1700"><span class="run__mark" data-at="2100" data-keep=""></span><span data-i18n="sc.e.t1">abre a home</span><em>0.4s</em></li>
+<li data-at="2200"><span class="run__mark" data-at="2700" data-keep=""></span><span data-i18n="sc.e.t2">adiciona item ao carrinho</span><em>0.8s</em></li>
+<li data-at="2800"><span class="run__mark" data-at="3300" data-keep=""></span><span data-i18n="sc.e.t3">aplica cupom de desconto</span><em>0.6s</em></li>
+<li data-at="3400"><span class="run__mark" data-at="4000" data-keep=""></span><span data-i18n="sc.e.t4">finaliza o pedido</span><em>1.1s</em></li>
+</ul>
+<div class="run__foot" data-at="4200">
+<span class="ok">4 passed</span> <span class="muted">(2.9s)</span>
+<span class="pill">web</span><span class="pill">android</span><span class="pill">ios</span>
+</div>
+<span class="run__track"><span class="run__fill" data-at="1700" data-keep=""></span></span>
+</div>
+</div>
+</article>
+<!-- 3. API -->
+<article class="skill reveal">
+<div class="skill__body">
+<h3 data-i18n="sk.api.title">Testes de API</h3>
+<p data-i18n="sk.api.text">
+              Valido o que acontece "por trás da tela": status, contratos, formato dos dados,
+              regras de negócio e tempo de resposta das APIs, com testes manuais e automatizados.
+            </p>
+</div>
+<div aria-hidden="true" class="skill__visual">
+<div class="scene scene--api" data-loop="7500">
+<p class="api__req">
+<span class="verb">POST</span> <span data-at="200" data-i18n="sc.a.path" data-type="/v1/pix"></span>
+<span class="status" data-at="1100">201 Created</span>
+<span class="muted ms" data-at="1100">142ms</span>
+</p>
+<pre class="api__json"><span data-at="1500">{</span>
+<span data-at="1700">  <b>"id"</b>: <i>"px_7f3a"</i>,</span>
+<span data-at="1900">  <b data-i18n="sc.a.k2">"valor"</b>: 50.00,</span>
+<span data-at="2100">  <b>"status"</b>: <i data-i18n="sc.a.v3">"agendado"</i></span>
+<span data-at="2300">}</span></pre>
+<p class="asserts">
+<span data-at="2900">✓ status 201</span>
+<span data-at="3300">✓ schema</span>
+<span data-at="3700">✓ &lt; 300ms</span>
+</p>
+</div>
+</div>
+</article>
+<!-- 4. Banco de dados -->
+<article class="skill reveal">
+<div class="skill__body">
+<h3 data-i18n="sk.db.title">Validação em banco de dados</h3>
+<p data-i18n="sk.db.text">
+              Confiro diretamente no banco se o que a tela e a API mostram foi realmente salvo do jeito certo, encontrando inconsistências e falhas de gravação antes do usuário.
+            </p>
+</div>
+<div aria-hidden="true" class="skill__visual">
+<div class="scene scene--sql" data-loop="8000">
+<p class="term__cmd"><span class="ok">sql&gt;</span> <span data-at="200" data-i18n="sc.d.query" data-speed="28" data-type="SELECT status, valor FROM pix WHERE id = 'px_7f3a';"></span></p>
+<table class="sql__table">
+<tr data-at="2200"><th>id</th><th>status</th><th data-i18n="sc.d.col">valor</th></tr>
+<tr data-at="2500"><td>px_7f3a</td><td data-i18n="sc.d.status">agendado</td><td>50.00</td></tr>
+</table>
+<p class="muted sql__rows" data-at="2700" data-i18n="sc.d.rows">(1 linha)</p>
+<p class="sql__match" data-at="3400">api.status == db.status <span class="ok" data-i18n="sc.d.ok">✓ consistente</span></p>
+</div>
+</div>
+</article>
+<!-- 5. Performance -->
+<article class="skill skill--wide reveal">
+<div class="skill__body">
+<h3 data-i18n="sk.perf.title">CI/CD e indicadores de qualidade</h3>
+<p data-i18n="sk.perf.text">Integro testes ao GitHub Actions, investigo resultados no Allure e acompanho indicadores com evidências rastreáveis. Otimizei a pipeline Mobile mantendo os mesmos cenários.</p>
+</div>
+<div aria-hidden="true" class="skill__visual">
+<div class="scene scene--perf" data-loop="9000"><p class="term__cmd"><span class="ok">$</span> GitHub Actions · Mobile</p><p data-at="300">Appium + WebdriverIO + TypeScript</p><p data-at="1000">110 min → 53–60 min</p><p class="ok" data-at="1700">✓ mesmos cenários</p><p data-at="2400">Allure · evidências e diagnóstico</p></div>
+</div>
+</article>
+<!-- 6. Planejamento -->
+<article class="skill skill--wide reveal">
+<div class="skill__body">
+<h3 data-i18n="sk.plan.title">Planejamento e estratégia de testes</h3>
+<p data-i18n="sk.plan.text">
+              Leio requisitos e regras de negócio para transformar cada critério de aceite em
+              cenários de teste, mapeando riscos, casos de borda e o que é mais importante
+              cobrir primeiro.
+            </p>
+</div>
+<div aria-hidden="true" class="skill__visual">
+<div class="scene scene--plan" data-loop="9000">
+<div class="plan__col">
+<p class="plan__label" data-i18n="sc.pl.req">requisito</p>
+<div class="plan__story" data-at="200">
+<b data-i18n="sc.pl.hu">HU-31</b> <span data-i18n="sc.pl.story">Agendar Pix para uma data futura</span>
+</div>
+<p class="plan__crit" data-at="700"><b data-i18n="sc.pl.ca1">CA1</b> <span data-i18n="sc.pl.c1">data futura é aceita</span></p>
+<p class="plan__crit" data-at="1000"><b data-i18n="sc.pl.ca2">CA2</b> <span data-i18n="sc.pl.c2">data passada é recusada</span></p>
+<p class="plan__crit" data-at="1300"><b data-i18n="sc.pl.ca3">CA3</b> <span data-i18n="sc.pl.c3">limite diário respeitado</span></p>
+</div>
+<div class="plan__col">
+<p class="plan__label" data-i18n="sc.pl.cases">cenários</p>
+<p class="case" data-at="1900"><b data-i18n="sc.pl.ct1">CT01</b> <span data-i18n="sc.pl.t1">agendar para amanhã</span> <span class="kind kind--pos" data-i18n="sc.pl.pos">positivo</span></p>
+<p class="case" data-at="2300"><b data-i18n="sc.pl.ct2">CT02</b> <span data-i18n="sc.pl.t2">agendar para ontem</span> <span class="kind kind--neg" data-i18n="sc.pl.neg">negativo</span></p>
+<p class="case" data-at="2700"><b data-i18n="sc.pl.ct3">CT03</b> <span data-i18n="sc.pl.t3">agendar para hoje 23:59</span> <span class="kind kind--edge" data-i18n="sc.pl.edge">borda</span></p>
+<p class="case" data-at="3100"><b data-i18n="sc.pl.ct4">CT04</b> <span data-i18n="sc.pl.t4">valor = limite diário</span> <span class="kind kind--edge" data-i18n="sc.pl.edge">borda</span></p>
+</div>
+<div class="plan__col">
+<p class="plan__label" data-i18n="sc.pl.cov">cobertura</p>
+<div class="cov" data-at="3700" data-keep=""><span data-i18n="sc.pl.crit">critérios</span><b>3/3</b><i style="--w:100%"></i></div>
+<div class="cov" data-at="4000" data-keep=""><span data-i18n="sc.pl.risks">riscos</span><b data-i18n="sc.pl.high">2 altos</b><i style="--w:66%"></i></div>
+<div class="cov" data-at="4300" data-keep=""><span data-i18n="sc.pl.edges">bordas</span><b>2</b><i style="--w:50%"></i></div>
+<p class="plan__ready ok" data-at="5000" data-i18n="sc.pl.ready">✓ pronto para execução</p>
+</div>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- ============ STACK ============ -->
+<section class="section container" id="stack">
+<p class="eyebrow" data-i18n="stack.eyebrow">Ferramentas</p>
+<h2 class="section__title" data-i18n="stack.title">Tecnologias que uso e conheço</h2>
+<div class="window stack reveal">
+<div class="window__bar">
+<span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+<span class="window__title" data-i18n="stack.window">ferramentas</span>
+</div>
+<div class="stack__list" id="stack-list">
+<!-- Linhas geradas por script.js a partir do array STACK -->
+</div>
+</div>
+</section>
+<!-- ============ PROJETOS ============ -->
+<section class="section container" id="projetos">
+<p class="eyebrow" data-i18n="projects.eyebrow">Projetos</p>
+<h2 class="section__title" data-i18n="projects.title">Meu trabalho na prática</h2>
+<p class="section__intro" data-i18n="projects.intro">Projetos em que aplico automação, testes de API e indicadores de qualidade. O dashboard da Deskfy é um projeto corporativo com acesso restrito ao repositório.</p>
+<div aria-label="Filtrar projetos" class="filters" data-i18n-aria="projects.filter" role="group">
+<button aria-pressed="true" class="filter" data-filter="all" type="button"><span data-i18n="projects.f.all">Todos</span> <small></small></button>
+<button aria-pressed="false" class="filter" data-filter="mobile" type="button"><span>Mobile / APP</span> <small></small></button>
+<button aria-pressed="false" class="filter" data-filter="web" type="button"><span data-i18n="projects.f.web">Web E2E</span> <small></small></button>
+<button aria-pressed="false" class="filter" data-filter="api" type="button"><span>API</span> <small></small></button>
+<button aria-pressed="false" class="filter" data-filter="dashboard" type="button">Dashboard <small></small></button></div><p aria-live="polite" class="sr-only" id="project-status" role="status"></p>
+<div class="projects" id="projects-grid">
+<!-- Cards gerados por script.js a partir do array PROJECTS (projects.js) -->
+</div>
+<p class="projects__more">
+<a class="btn" href="https://github.com/Roger-Matos" rel="noopener" target="_blank"><span data-i18n="projects.more">Ver todos no GitHub</span> </a>
+</p>
+</section>
+<!-- ============ TRAJETÓRIA ============ -->
+<section class="section container" id="trajetoria">
+<p class="eyebrow" data-i18n="journey.eyebrow">Trajetória</p>
+<h2 class="section__title" data-i18n="journey.title">O caminho até aqui</h2>
+<div aria-label="Trajetória" class="tabs" data-i18n-aria="journey.tabs" role="tablist">
+<button aria-controls="panel-exp" aria-selected="true" class="tab" data-i18n="journey.tab.exp" id="tab-exp" role="tab" type="button">Experiência</button>
+<button aria-controls="panel-edu" aria-selected="false" class="tab" data-i18n="journey.tab.edu" id="tab-edu" role="tab" tabindex="-1" type="button">Formação</button>
+<span aria-hidden="true" class="tabs__ink"></span>
+</div>
+<!-- Experiência -->
+<div aria-labelledby="tab-exp" class="tab-panel" id="panel-exp" role="tabpanel" tabindex="0">
+<ol class="timeline">
+<li class="tl tl--now">
+<span aria-hidden="true" class="tl__dot"></span>
+<div class="tl__card">
+<p class="tl__date" data-i18n="exp.1.date">nov 2024 – atual</p>
+<h3 class="tl__role" data-i18n="exp.1.role">Analista de Qualidade de Software</h3>
+<p class="tl__org">Deskfy</p>
+<p class="tl__text" data-i18n="exp.1.text">Criação e manutenção da automação Web com 70 cenários para quatro perfis de acesso. Automação Android e iOS com WebdriverIO, Appium e TypeScript, com 10 bugs identificados pela suíte em dois meses. Otimização da pipeline Mobile e desenvolvimento do dashboard de indicadores até o deploy na AWS.</p>
+<ul class="tl__tags"><li>Playwright</li><li>TypeScript</li><li>Appium</li><li>WebdriverIO</li><li>GitHub Actions</li><li>Allure</li><li>AWS</li></ul>
+</div>
+</li>
+<li class="tl">
+<span aria-hidden="true" class="tl__dot"></span>
+<div class="tl__card">
+<p class="tl__date" data-i18n="exp.2.date">ago 2023 – nov 2024</p>
+<h3 class="tl__role" data-i18n="exp.2.role">Testador de Software QA</h3>
+<p class="tl__org">Symtropy</p>
+<p class="tl__text" data-i18n="exp.2.text">Testes funcionais, exploratórios e regressivos, automações com Cypress e testes de APIs com Postman. Contato com clientes para feedback e apresentação de entregas. Apoio a estagiários e trainees de QA.</p>
+<ul class="tl__tags"><li>Cypress</li><li>JavaScript</li><li>Postman</li><li>Testes exploratórios</li></ul>
+</div>
+</li>
+</ol>
+</div>
+<!-- Formação -->
+<div aria-labelledby="tab-edu" class="tab-panel" hidden="" id="panel-edu" role="tabpanel" tabindex="0"><article class="edu window"><div class="window__bar"><span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span><span class="window__title">Universidade Tuiuti do Paraná</span></div><div class="edu__body"><p class="tl__date">set 2026</p><h3 class="edu__course" data-i18n="roger.edu.0">Pós-graduação em DevOps</h3><p class="edu__school">Universidade Tuiuti do Paraná</p></div></article><article class="edu window"><div class="window__bar"><span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span><span class="window__title">Centro Universitário Módulo</span></div><div class="edu__body"><p class="tl__date">dez 2024</p><h3 class="edu__course" data-i18n="roger.edu.1">Análise e Desenvolvimento de Sistemas</h3><p class="edu__school">Centro Universitário Módulo</p></div></article></div>
+</section>
+<!-- ============ DEPOIMENTOS ============ -->
+<section class="section container" id="depoimentos">
+<p class="eyebrow" data-i18n="testi.eyebrow">Depoimentos</p>
+<h2 class="section__title" data-i18n="testi.title">O que dizem sobre meu trabalho</h2>
+<p class="section__intro" data-i18n="testi.intro">Recomendações de quem trabalhou diretamente comigo.</p>
+<div class="quotes">
+<figure class="quote reveal">
+<span aria-hidden="true" class="quote__mark">“</span>
+<blockquote>
+<p>Como QA, ele sempre manteve o foco na qualidade das entregas, trazendo um olhar crítico e técnico para cada entrega.</p>
+</blockquote>
+<figcaption class="quote__author">
+<span aria-hidden="true" class="px-avatar" data-seed="Pedro Paulo Gouvea"></span>
+<span>
+<b>Pedro Paulo Gouvea</b>
+<small>Quality Strategist · QA Engineer</small>
+</span>
+</figcaption>
+</figure>
+<figure class="quote reveal">
+<span aria-hidden="true" class="quote__mark">“</span>
+<blockquote>
+<p>Roger é alguém com quem sempre se pode contar: proativo, organizado e com uma visão analítica que faz a diferença em qualquer projeto.</p>
+</blockquote>
+<figcaption class="quote__author">
+<span aria-hidden="true" class="px-avatar" data-seed="Manuela Pazzini Gomes"></span>
+<span>
+<b>Manuela Pazzini Gomes</b>
+<small>Técnica Ambiental</small>
+</span>
+</figcaption>
+</figure>
+<figure class="quote reveal">
+<span aria-hidden="true" class="quote__mark">“</span>
+<blockquote>
+<p>Sua comunicação e paciência são qualidades que considero notáveis, e sua habilidade em transmitir informações foi crucial para o meu desenvolvimento profissional.</p>
+</blockquote>
+<figcaption class="quote__author">
+<span aria-hidden="true" class="px-avatar" data-seed="Sarah Batagioti"></span>
+<span>
+<b>Sarah Batagioti</b>
+<small>Analista Desenvolvedor Júnior · Kaffa Tech</small>
+</span>
+</figcaption>
+</figure>
+</div>
+</section>
+<!-- ============ CONTATO ============ -->
+<section class="section container" id="contato">
+<p class="eyebrow" data-i18n="contact.eyebrow">Contato</p>
+<h2 class="section__title" data-i18n="contact.title">Onde me encontrar</h2>
+<div class="contact">
+<div aria-hidden="true" class="window qa-art reveal">
+<div class="window__bar">
+<span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+<span class="window__title" data-i18n="qa.title">caça-bugs</span>
+<span class="qa-score">✓ <b>0</b></span>
+<span class="qa-status" data-state="watch"><i></i><span class="qa-status__text" data-i18n="qa.watching">monitorando</span></span>
+</div>
+<div class="qa-art__body">
+<span class="qa-lens">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" viewbox="0 0 56 56">
+<circle cx="22" cy="22" fill="currentColor" fill-opacity=".08" r="15" stroke-width="2.5"></circle>
+<path d="M33 33 50 50" stroke-width="5"></path>
+</svg>
+</span>
+<span class="qa-fx">
+<span class="qa-wave"></span>
+<span class="qa-wave qa-wave--2"></span>
+<span class="qa-burst"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+<span class="qa-done">
+<svg viewbox="0 0 48 48"><circle class="qa-done__circle" cx="24" cy="24" r="20"></circle><path class="qa-done__check" d="M14.5 24.5l6.5 6.5 13-14"></path></svg>
+</span>
+<span class="qa-pop" data-i18n="qa.pop">corrigido!</span>
+</span>
+<p class="qa-hint" data-i18n="qa.hint">clique no bug para corrigir</p>
+<span class="qa-bug">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24">
+<path class="qa-bug__legs qa-bug__legs--a" d="M6.5 9 3 7M6 13H2.5M6.5 17 3 19.5"></path>
+<path class="qa-bug__legs qa-bug__legs--b" d="M17.5 9 21 7M18 13h3.5M17.5 17l3.5 2.5"></path>
+<ellipse cx="12" cy="13.5" fill="currentColor" fill-opacity=".22" rx="5.5" ry="6.5"></ellipse>
+<path d="M12 7.5v12.5"></path>
+<circle cx="12" cy="5.5" r="2.4"></circle>
+<path d="M10.5 3.6 9 2M13.5 3.6 15 2"></path>
+</svg>
+</span>
+</div>
+</div>
+<ul class="contact__links">
+<li class="reveal">
+<a class="contact__item" href="mailto:rogergabrielhid@gmail.com">
+<span class="contact__label">E-mail</span>
+<span class="contact__value">rogergabrielhid@gmail.com</span>
+<span aria-hidden="true" class="contact__icon contact__icon--mail"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="16" rx="2" width="20" x="2" y="4"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></span>
+</a>
+</li>
+<li class="reveal">
+<a class="contact__item" href="https://www.linkedin.com/in/roger-matos/" rel="noopener" target="_blank">
+<span class="contact__label">LinkedIn</span>
+<span class="contact__value">linkedin.com/in/roger-matos</span>
+<span aria-hidden="true" class="contact__icon contact__icon--link"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg></span>
+</a>
+</li>
+<li class="reveal">
+<a class="contact__item" href="https://github.com/Roger-Matos" rel="noopener" target="_blank">
+<span class="contact__label">GitHub</span>
+<span class="contact__value">github.com/Roger-Matos</span>
+<span aria-hidden="true" class="contact__icon contact__icon--link"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg></span>
+</a>
+</li>
+<li class="reveal">
+<a class="contact__item" download="ROGER_MATOS_Curriculo.pdf" href="assets/ROGER_MATOS_Curriculo.pdf" rel="noopener" target="_blank">
+<span class="contact__label" data-i18n="contact.cv">Currículo</span>
+<span class="contact__value" data-i18n="contact.cvValue">Baixar PDF</span>
+<span aria-hidden="true" class="contact__icon contact__icon--download"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path class="dl-arrow" d="m7 10 5 5 5-5M12 15V3"></path></svg></span>
+</a>
+</li>
+</ul>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="container footer__inner">
+<span>© <span id="year"></span> Roger Matos</span>
+</div>
+</footer>
+<button aria-label="Voltar ao topo" class="to-top" data-i18n-aria="totop" type="button">
+<svg aria-hidden="true" class="to-top__ring" viewbox="0 0 46 46"><circle cx="23" cy="23" r="22"></circle></svg>
+<span aria-hidden="true" class="to-top__arrow">↑</span>
+</button>
+<script src="js/avatar-ascii.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/projects.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

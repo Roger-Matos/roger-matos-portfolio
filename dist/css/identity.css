@@ -1,0 +1,102 @@
+/* Roger Matos — graphite, copper and precise technical details. */
+:root {
+  --bg: #101318;
+  --bg-2: #171c23;
+  --bg-3: #202731;
+  --line: #2a323d;
+  --line-2: #3b4653;
+  --green: #f2af7d;
+  --green-dim: #855537;
+  --green-bg: rgba(242,175,125,.08);
+  --text: #f0f1f3;
+  --text-2: #c3cbd5;
+  --muted: #a1adbc;
+  --on-accent: #17110c;
+  --accent-hover: #ffc69b;
+  --topbar-bg: rgba(16,19,24,.94);
+  --spot: rgba(242,175,125,.25);
+  --ascii-ink: 225, 229, 236;
+  --ascii-accent: 242, 175, 125;
+  --font-reading: 'DM Sans', sans-serif;
+  --font-heading: 'Space Grotesk', sans-serif;
+}
+[data-theme="light"] {
+  --bg: #f6f7f9;
+  --bg-2: #ffffff;
+  --bg-3: #edf0f4;
+  --line: #dce1e8;
+  --line-2: #c5ced9;
+  --green: #924613;
+  --green-dim: #ba8b67;
+  --green-bg: rgba(146,70,19,.06);
+  --text: #202934;
+  --text-2: #3d4b5c;
+  --muted: #596879;
+  --on-accent: #fff;
+  --accent-hover: #78380f;
+  --topbar-bg: rgba(246,247,249,.94);
+  --spot: rgba(146,70,19,.15);
+  --ascii-ink: 32, 41, 52;
+  --ascii-accent: 146, 70, 19;
+}
+body { font-family: var(--font-reading); }
+h1, h2, h3, .nav__brand { font-family: var(--font-heading); }
+.nav__brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-size: 17px; letter-spacing: -.5px; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 34px; height: 34px; background: var(--green); color: var(--on-accent); font-size: 13px; font-weight: 700; border-radius: 9px 2px 9px 2px; letter-spacing: -.8px; }
+.nav__menu a { font-size: 14px; font-weight: 500; }
+.hero { position: relative; }
+.hero__name { font-size: clamp(44px, 6.5vw, 78px); font-weight: 600; letter-spacing: -3px; line-height: 1.08; }
+.prompt { margin-bottom: 24px; font-family: var(--font); font-size: 12px; letter-spacing: 2px; color: var(--green); }
+.hero__role { margin-top: 22px; font-size: 18px; color: var(--text-2); }
+.hero__tagline { font-size: 19px; line-height: 1.75; max-width: 48ch; }
+.boot { font-family: var(--font); font-size: 12px; border: 0; border-left: 2px solid var(--green-dim); background: transparent; padding-left: 18px; }
+.btn { border-radius: 7px; font-family: var(--font-reading); font-size: 15px; font-weight: 600; padding: 12px 22px; }
+.btn--primary { box-shadow: 0 5px 20px rgba(0,0,0,.12); }
+.hero__avatar-window { border-radius: 18px; border-color: var(--line-2); box-shadow: 16px 16px 0 var(--green-bg); }
+.hero__avatar-window .window__bar { background: var(--bg-2); padding: 14px 18px; }
+.hero__avatar-window .window__title { color: var(--text-2); font-family: var(--font); font-size: 12px; }
+.avatar__hint { padding: 12px 18px; font-family: var(--font); }
+.section { padding-block: 80px; }
+.eyebrow { font-family: var(--font); font-size: 12px; letter-spacing: 1.8px; margin-bottom: 14px; }
+.eyebrow::after { display: none; }
+.section__title { font-size: clamp(30px, 4vw, 42px); font-weight: 500; letter-spacing: -1.3px; }
+.section__intro { max-width: 70ch; font-size: 17px; line-height: 1.7; }
+.skill, .pillar, .quote, .tl__card, .edu { border-radius: 12px; }
+.skill__body h3, .pillar h3 { font-size: 20px; }
+.scene, .window__bar, .tag, .stack__icon, .perf__stats, .qa-art { font-family: var(--font); }
+.project { border-radius: 14px; }
+.project__body { padding: 26px; }
+.project__title { font-size: 24px; letter-spacing: -.6px; }
+.project__origin { font-family: var(--font); font-size: 11px; letter-spacing: 1px; }
+.project__tags li, .tl__tags li { background: transparent; border-color: var(--line-2); border-radius: 4px; }
+.project--featured { border-color: var(--green-dim); }
+.project--featured .project__title { font-size: clamp(28px, 3vw, 36px); }
+.project--featured .project__desc { font-size: 18px; }
+.filter { border-radius: 6px; font-family: var(--font-reading); }
+.filter[aria-pressed="true"] { background: var(--green); color: var(--on-accent); }
+.filter[aria-pressed="true"] small { color: inherit; }
+.quote__mark { color: var(--green); font-family: Georgia,serif; }
+.quote blockquote { font-size: 18px; line-height: 1.8; }
+.quote__author b { font-family: var(--font-heading); font-size: 16px; }
+.contact__item { border-radius: 9px; }
+.contact__label { font-family: var(--font); }
+.hero__contacts a { text-decoration: underline; text-decoration-color: var(--line-2); }
+@media (min-width: 860px) {
+  .hero { padding-block: 86px; min-height: 660px; }
+  .project--featured .project__body { padding: 38px; }
+}
+@media (max-width: 599px) {
+  .hero { padding-block: 40px 56px; }
+  .hero__name { font-size: clamp(42px, 11vw, 60px); letter-spacing: -2px; }
+  .hero__role { font-size: 16px; }
+  .hero__tagline { font-size: 17px; }
+  .hero__avatar-window { max-width: 340px; box-shadow: 6px 6px 0 var(--green-bg); }
+  .section { padding-block: 56px; }
+  .project__body { padding: 22px; }
+  .nav__brand { font-size: 14px; gap: 6px; }
+  .brand-mark { width: 28px; height: 32px; font-size: 11px; }
+}
+@media (max-width: 360px) {
+  .nav__brand { font-size: 12px; }
+  .brand-mark { width: 25px; }
+}

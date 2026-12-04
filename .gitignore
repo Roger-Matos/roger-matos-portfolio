@@ -1,0 +1,16 @@
+# Local tools, reference material and generated archives
+.tools/
+reference/
+.openai/
+adapt.py
+*.zip
+
+# Credentials and hosting metadata
+.vercel/
+.env
+.env.*
+!.env.example
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
