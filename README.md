@@ -34,10 +34,5 @@ cd dist
 vercel deploy --prod --yes --project roger-matos-portfolio --scope roger-matos
 ```
 
-## Projetos apresentados
 
-O Dashboard QA da Deskfy é descrito como experiência profissional. Seu código, acesso e dados internos não fazem parte deste repositório.
 
-## Referência visual
-
-A estrutura inicial foi inspirada no portfólio de [Julie Godoi](https://juliegodoi.vercel.app/), com adaptação de conteúdo, identidade visual e navegação para Roger Matos.
